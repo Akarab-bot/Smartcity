@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".SignIn">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign In"
+        android:textAlignment="center"
+        android:textSize="30sp"/>
+    <EditText
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:textColorHint="#D5C2C2"
+    android:padding="12dp"
+    android:background="@drawable/edittext"
+    android:drawableStart="@drawable/user"
+    android:drawablePadding="10dp"
+    android:hint="Enter username"
+    />
+    <EditText
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:textColorHint="#D5C2C2"
+        android:padding="12dp"
+        android:background="@drawable/edittext"
+        android:drawableStart="@drawable/mail"
+        android:drawablePadding="10dp"
+        android:hint="Enter email"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin=""
+
+
+
+</LinearLayout>
